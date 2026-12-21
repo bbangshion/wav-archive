@@ -1,9 +1,20 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T10:59:35.923362+00:00",
+  "generatedAt": "2026-12-21T09:21:57.479998+00:00",
   "source": "tripleS official YouTube channel / YouTube Data API",
   "coverage": "official-playlist",
   "episodes": [
+    {
+      "videoId": "oOIa6tWVbuU",
+      "date": "2026-12-20",
+      "title": "수달 마을 이장님 생일파티🦦🎂 | tripleS 트리플에스 : SIGNAL LIVE 261220",
+      "kind": "LIVE",
+      "members": [],
+      "tags": [
+        "생일"
+      ],
+      "summary": "수달 마을 이장님 생일파티🦦🎂 — 공식 SIGNAL의 그날 기록."
+    },
     {
       "videoId": "cctEr44ikmE",
       "date": "2026-12-04",
