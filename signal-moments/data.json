@@ -1,9 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T08:57:35.932037+00:00",
+  "generatedAt": "2026-12-28T10:05:09.887385+00:00",
   "source": "tripleS official YouTube channel / YouTube Data API",
   "coverage": "official-playlist",
   "episodes": [
+    {
+      "videoId": "1FnM5wXYDx8",
+      "date": "2026-12-28",
+      "title": "내가 전생에 사람이 아니었다고?! | SIGNAL 261228",
+      "kind": "SIGNAL",
+      "members": [],
+      "tags": [],
+      "summary": "내가 전생에 사람이 아니었다고?! — 공식 SIGNAL의 그날 기록."
+    },
     {
       "videoId": "HRJ5r0G9OUA",
       "date": "2026-12-22",
