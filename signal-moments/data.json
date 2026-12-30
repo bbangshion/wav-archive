@@ -1,9 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T10:05:09.887385+00:00",
+  "generatedAt": "2026-12-30T09:40:52.654760+00:00",
   "source": "tripleS official YouTube channel / YouTube Data API",
   "coverage": "official-playlist",
   "episodes": [
+    {
+      "videoId": "Jkvrh1ljG9c",
+      "date": "2026-12-29",
+      "title": "2026 tripleS Awards 역대급 스케일로 돌아온 미소녀들💞  | SIGNAL 261229",
+      "kind": "SIGNAL",
+      "members": [],
+      "tags": [],
+      "summary": "2026 tripleS Awards 역대급 스케일로 돌아온 미소녀들💞 — 공식 SIGNAL의 그날 기록."
+    },
     {
       "videoId": "1FnM5wXYDx8",
       "date": "2026-12-28",
